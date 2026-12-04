@@ -79,6 +79,9 @@ depends = []
 # Ghostty
 ".config/ghostty/config" = "~/.config/ghostty/config"
 
+# Rex
+".config/rex/init.lua" = "~/.config/rex/init.lua"
+
 # Alacritty
 ".config/alacritty/alacritty.toml" = "~/.config/alacritty/alacritty.toml"
 ".config/alacritty/themes/catppuccin-frappe.toml" = "~/.config/alacritty/themes/catppuccin-frappe.toml"
