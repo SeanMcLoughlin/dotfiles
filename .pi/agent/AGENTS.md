@@ -24,6 +24,7 @@
 - **Never write what you did not do.** No rejected alternatives, no design you considered instead, no justifying a choice by naming the option you turned down. This applies to merge request descriptions, commit messages, Jira tickets, documentation and code comments. State what the change does, state a constraint as a positive fact about the present, and stop. If a sentence can only justify itself by naming the road not taken, cut the sentence.
 - Prefer to use `fd` instead of `find`. If you're reaching for `find`, try using `fd` first. If not available, default back to `find`.
 - Do not do `git push` unless the user specifically says you can for that turn of the conversation.
+- **A long watch must not wake you or me when nothing changed.** When you watch something for hours (Jira, a slow external state), give the watch to a cheap subagent (Haiku). The subagent runs the check in the foreground in steps shorter than 10 minutes, and runs it again at once when it finds nothing. It ends its turn only when it finds a change, and then it reports only that change to you. Do not make yourself the agent that a periodic timeout wakes, and do not tell me that a period ended with no news.
 - When writing markdown files...
   - Do not use hard line wraps. Use soft line wraps.
   - Use `prettier` to format the documents.
