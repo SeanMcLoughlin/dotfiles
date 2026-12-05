@@ -21,3 +21,4 @@
 
 # Company-specific bashrc
 .bashrc_spm.bash
+*.bak
