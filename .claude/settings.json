@@ -231,6 +231,5 @@
   "theme": "auto",
   "editorMode": "normal",
   "verbose": false,
-  "preferredNotifChannel": "notifications_disabled",
-  "skipAutoPermissionPrompt": true
+  "preferredNotifChannel": "notifications_disabled"
 }
