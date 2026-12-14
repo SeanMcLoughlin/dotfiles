@@ -24,6 +24,9 @@ depends = []
 ".config/helix/languages.toml" = "~/.config/helix/languages.toml"
 ".config/nvim" = { target = "~/.config/nvim", type = "symbolic" }
 
+# Codex
+".codex/config.toml" = "~/.codex/config.toml"
+
 # Claude Code
 ".claude/settings.json" = "~/.claude/settings.json"
 ".claude/hooks/worktree-create.sh" = { target = "~/.claude/hooks/worktree-create.sh", type = "symbolic" }
