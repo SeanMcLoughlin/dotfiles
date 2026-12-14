@@ -154,3 +154,7 @@ set PATH $PATH /Users/smcloughlin/.local/bin
 # Added by LM Studio CLI (lms)
 set -gx PATH $PATH /Users/smcloughlin/.lmstudio/bin
 # End of LM Studio CLI section
+
+# bun
+set --export BUN_INSTALL "$HOME/.bun"
+set --export PATH $BUN_INSTALL/bin $PATH
